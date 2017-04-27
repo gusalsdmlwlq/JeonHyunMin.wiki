@@ -1,4 +1,4 @@
-* 기능
+![메인 화면](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project%231/noteapp/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7(13).png)* 기능
 1. 달력 - 메인 화면에 달력을 표시. 
           오늘 날짜는 굵게 표시. 
           날짜를 클릭하면 해당 날짜의 저장된 메모 목록 불러오기.
