@@ -1,5 +1,6 @@
-![메인 화면](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project%231/noteapp/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7(13).png)
-![메모](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project%231/noteapp/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7(12).png)
+![메인 화면](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project%231/1.png)
+![메모](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project%231/2.png)
+![검색](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project%231/3.png)
 * 기능
 1. 달력 - 메인 화면에 달력을 표시. 
           오늘 날짜는 굵게 표시. 
