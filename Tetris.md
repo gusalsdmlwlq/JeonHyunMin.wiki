@@ -1,13 +1,13 @@
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/1.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/2.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/3.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/4.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/5.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/6.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/7.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/8.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/9.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/10.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/1.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/2.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/3.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/4.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/5.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/6.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/7.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/8.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/9.png)
+![1](https://github.com/gusalsdmlwlq/SE-2017/tree/master/Project2/10.png)
 # 게임 설명
 * 기본적인 테트리스
 * 7종류의 블럭
