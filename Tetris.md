@@ -47,32 +47,31 @@ colors = {1: (255, 0, 0), 2: (0, 255, 0), 3: (0, 0, 255), 4: (255, 255, 0),
     5: (0, 255, 255), 6: (255, 0, 255), 7: (255,255,255)}
 블록들의 색깔을 변수로 지정해둠.
 
-while tetris.game: ##메인 루프 / 화면 표시
-    newTick = pygame.time.get_ticks()
-    diff = newTick - lastTick
-    lastTick = newTick
-    update(diff)
+    while tetris.game: ##메인 루프 / 화면 표시
+        newTick = pygame.time.get_ticks()
+        diff = newTick - lastTick
+        lastTick = newTick
+        update(diff)
 
-    screen.fill((0, 0, 0))
+        screen.fill((0, 0, 0))
 
-    drawBlock(screen, rect, tetris.getGameMap(), (0, 0))
-    drawBlock(screen, rect, tetris.getBlock().getRotatedShape(),tetris.getPosition())
-    drawBlock(screen, rect, tetris.getnextBlock().getnextblock(), (25,3))
-    pygame.draw.rect(screen, (50, 50, 50), (375, 0, 150, 500))
-    screen.blit(text_nextblock, textrect_nextblock)
-    screen.blit(text_stage,textrect_stage)
-    screen.blit(text_score, textrect_score)
-    text_stage_ = font2.render(str(tetris.stage), True, (200, 0, 0))
-    screen.blit(text_stage_, textrect_stage_)
-    text_score_ = font2.render(str(tetris.score), True, (100, 100, 100))
-    screen.blit(text_score_, textrect_score_)
+        drawBlock(screen, rect, tetris.getGameMap(), (0, 0))
+        drawBlock(screen, rect, tetris.getBlock().getRotatedShape(),tetris.getPosition())
+        drawBlock(screen, rect, tetris.getnextBlock().getnextblock(), (25,3))
+        pygame.draw.rect(screen, (50, 50, 50), (375, 0, 150, 500))
+        screen.blit(text_nextblock, textrect_nextblock)
+        screen.blit(text_stage,textrect_stage)
+        screen.blit(text_score, textrect_score)
+        text_stage_ = font2.render(str(tetris.stage), True, (200, 0, 0))
+        screen.blit(text_stage_, textrect_stage_)
+        text_score_ = font2.render(str(tetris.score), True, (100, 100, 100))
+        screen.blit(text_score_, textrect_score_)
 def drawBlock(screen, rect, shape, position): #블록 그리기
     for y in range(len(shape)):
         for x in range(len(shape[0])):
             if not shape[y][x] == 0:
                 rect.fill(colors[shape[y][x]])
                 screen.blit(rect, (25 * (x + position[0]), 25 * (y + position[1])))
-
 main에서 while문을 사용
 Screen.fill로 screen을 모두 비운 후
 Screen.blit으로 screen변수에 블록들과 텍스트를 그리고
