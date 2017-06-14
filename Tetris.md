@@ -41,12 +41,12 @@
 * stage 올라갈 때 효과음 추가
 * 블럭이 터질 때 이펙트와 효과음 추가
 
-#코드 설명
+# 코드 설명
 Main.py, game.py, blocks.py 3개의 파일로 나눔.
 colors = {1: (255, 0, 0), 2: (0, 255, 0), 3: (0, 0, 255), 4: (255, 255, 0),
     5: (0, 255, 255), 6: (255, 0, 255), 7: (255,255,255)}
 블록들의 색깔을 변수로 지정해둠.
-while tetris.game: ##메인 루프 / 화면 표시
+while tetris.game:
     newTick = pygame.time.get_ticks()
     diff = newTick - lastTick
     lastTick = newTick
@@ -65,7 +65,7 @@ while tetris.game: ##메인 루프 / 화면 표시
     screen.blit(text_stage_, textrect_stage_)
     text_score_ = font2.render(str(tetris.score), True, (100, 100, 100))
     screen.blit(text_score_, textrect_score_)
-def drawBlock(screen, rect, shape, position): #블록 그리기
+def drawBlock(screen, rect, shape, position):
     for y in range(len(shape)):
         for x in range(len(shape[0])):
             if not shape[y][x] == 0:
@@ -104,7 +104,7 @@ class Block7(Block):
 0 : 검은색(빈칸) 
 1~7 : 블록 종류별 색깔
 
-def __addBlockToGameMap(self): #화면에 블럭 표시
+def __addBlockToGameMap(self):
     for y in range(self._currentBlock.getHeight()):
         for x in range(self._currentBlock.getWidth()):
             value = self._currentBlock.getRotatedShape()[y][x]
@@ -116,7 +116,7 @@ def __addBlockToGameMap(self): #화면에 블럭 표시
 블록의 4*4 배열을 모두 돌며 테트리스 맵 배열의 색을 바꿔
 블록을 추가함.
 
-def __doesBlockCollide(self): #블럭에 닿은 경우
+def __doesBlockCollide(self):
     for y in range(self._currentBlock.getHeight()):
         for x in range(self._currentBlock.getWidth()):
             shapeValue = self._currentBlock.getRotatedShape()[y][x]
@@ -129,7 +129,7 @@ def __doesBlockCollide(self): #블럭에 닿은 경우
             if shapeValue and mapValue:
                 return True
     return False
-def __doesBlockCollidewithwall(self): #벽에 닿은 경우
+def __doesBlockCollidewithwall(self):
     for y in range(self._currentBlock.getHeight()):
         for x in range(self._currentBlock.getWidth()):
             shapeValue = self._currentBlock.getRotatedShape()[y][x]
@@ -141,13 +141,13 @@ def __doesBlockCollidewithwall(self): #벽에 닿은 경우
 블록이 다른 블록이나 벽과 닿았는지 검사하는 함수를 만듬.
 
 
-def lineclear(self,line): #꽉 찬 라인 비우기
+def lineclear(self,line):
     for x in range(0,15):
         self._gameMap[line][x] = 0
     for y in range(0,line):
         for z in range(0,15):
             self._gameMap[line-y][z] = self._gameMap[line-y-1][z]
-def linesclear(self): #한 줄이 꽉 찼는지 체크
+def linesclear(self):
     for y in range(0,20):
         x = 0
         while x<15:
@@ -164,7 +164,7 @@ def rotate(self):
     self._currentBlock.rotateCounterclockwise()
     xmove = 0
     ymove = 0
-    for y in range(self._currentBlock.getHeight()): #회전했을 때 벽에 닿으면 밀어냄
+    for y in range(self._currentBlock.getHeight()):
         for x in range(self._currentBlock.getWidth()):
             shapeValue = self._currentBlock.getRotatedShape()[y][x]
             y2 = self._position[1] + y
@@ -179,7 +179,7 @@ def rotate(self):
     self._position[1] += ymove
 블록을 회전시키고 벽에 닿으면 블록을 밀어내는 함수를 만듬.
 
-def getRotatedShape(self): #회전한 블럭 모양을 return
+def getRotatedShape(self):
     rotatedShape = self._shape
     for n in range(int(self._angle / 90)):
         rotatedShape = list(zip(*rotatedShape))[::-1]
@@ -253,7 +253,7 @@ if(tetris.stageup):
 stage가 올라가면 특수 효과를 만드는 기능.
 
 for event in pygame.event.get():
-    if event.type == pygame.QUIT: #종료
+    if event.type == pygame.QUIT:
         pygame.mixer.music.stop()
         pygame.mixer.music.load('bgm2.mp3')
         pygame.mixer.music.play()
