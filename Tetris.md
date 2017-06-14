@@ -43,8 +43,10 @@
 
 # 코드 설명
 Main.py, game.py, blocks.py 3개의 파일로 나눔.
+
 colors = {1: (255, 0, 0), 2: (0, 255, 0), 3: (0, 0, 255), 4: (255, 255, 0),
     5: (0, 255, 255), 6: (255, 0, 255), 7: (255,255,255)}
+
 블록들의 색깔을 변수로 지정해둠.
 
     while tetris.game: ##메인 루프 / 화면 표시
@@ -76,6 +78,7 @@ main에서 while문을 사용
 Screen.fill로 screen을 모두 비운 후
 Screen.blit으로 screen변수에 블록들과 텍스트를 그리고
 Pygame.display.flip으로 screen을 사용자의 게임 창에 표시함.
+
 def __initGameMap(self):
     gameMap = []
     for y in range(20):
@@ -83,9 +86,9 @@ def __initGameMap(self):
         for x in range(15):
             gameMap[y].append(0)
     return gameMap
+
 테트리스 맵을 20*15의 배열로 만듬.(가로 15 세로 20)
-colors = {1: (255, 0, 0), 2: (0, 255, 0), 3: (0, 0, 255), 4: (255, 255, 0),
-    5: (0, 255, 255), 6: (255, 0, 255), 7: (255,255,255)}
+
 class Block1(Block):
     
     def __init__(self):
@@ -113,8 +116,8 @@ def __addBlockToGameMap(self):
             y2 = self._position[1] + y
             x2 = self._position[0] + x
             self._gameMap[y2][x2] = value
-블록의 4*4 배열을 모두 돌며 테트리스 맵 배열의 색을 바꿔
-블록을 추가함.
+
+블록의 4*4 배열을 모두 돌며 테트리스 맵 배열의 색을 바꿔 블록을 추가함.
 
 def __doesBlockCollide(self):
     for y in range(self._currentBlock.getHeight()):
@@ -138,6 +141,7 @@ def __doesBlockCollidewithwall(self):
             if shapeValue and (x2<=-1 or x2>=15 or y2>=20):
                 return True
     return False
+
 블록이 다른 블록이나 벽과 닿았는지 검사하는 함수를 만듬.
 
 
@@ -158,6 +162,7 @@ def linesclear(self):
             self.fire_state[y] = 1
             self.lineclear(y)
             self.score += 100
+
 한 줄이 꽉 찼는지 검사하고 꽉 찬 줄을 0으로 바꿔 블록을 제거하는 함수를 만듬.
 
 def rotate(self):
@@ -177,6 +182,7 @@ def rotate(self):
                 ymove -= 1
     self._position[0] += xmove
     self._position[1] += ymove
+
 블록을 회전시키고 벽에 닿으면 블록을 밀어내는 함수를 만듬.
 
 def getRotatedShape(self):
@@ -184,6 +190,7 @@ def getRotatedShape(self):
     for n in range(int(self._angle / 90)):
         rotatedShape = list(zip(*rotatedShape))[::-1]
     return rotatedShape
+
 회전이 적용된 블록 모양을 리턴해주는 함수를 만듬.
 
 for x in range(len(tetris.fire_state)):
@@ -217,6 +224,7 @@ def drawfire(screen,line):
 
 if(tetris.score < 1000):
     os.startfile('main.py')
+
 score 1000을 달성하지 못하고 게임에서 패배하면 게임을 다시 실행시킴.
 
 if(tetris.stageup):
@@ -250,6 +258,7 @@ if(tetris.stageup):
         pygame.display.flip()
     time.sleep(2)
     pygame.mixer.music.play(-1, 0.0)
+
 stage가 올라가면 특수 효과를 만드는 기능.
 
 for event in pygame.event.get():
@@ -303,5 +312,6 @@ for event in pygame.event.get():
         if(os.path.exists('C:\Program Files (x86)\Blizzard App\Battle.net Launcher.exe')):
             os.startfile('C:\Program Files (x86)\Blizzard App\Battle.net Launcher.exe')
         sys.exit()
+
 게임을 종료하면 효과음을 재생시키고 이미지를 띄운 후 이미지를 회전시키다가 webbrowser.open으로 ‘히어로즈 오브 더 스톰’ 홈페이지를 띄우고 사용자의 컴퓨터에 Battle.net 앱이 기본 경로에 설치되어 있으면 Battle.net 앱을 실행시킴.
 
