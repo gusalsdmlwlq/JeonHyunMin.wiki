@@ -46,7 +46,8 @@ Main.py, game.py, blocks.py 3개의 파일로 나눔.
 colors = {1: (255, 0, 0), 2: (0, 255, 0), 3: (0, 0, 255), 4: (255, 255, 0),
     5: (0, 255, 255), 6: (255, 0, 255), 7: (255,255,255)}
 블록들의 색깔을 변수로 지정해둠.
-while tetris.game:
+
+while tetris.game: ##메인 루프 / 화면 표시
     newTick = pygame.time.get_ticks()
     diff = newTick - lastTick
     lastTick = newTick
@@ -65,7 +66,7 @@ while tetris.game:
     screen.blit(text_stage_, textrect_stage_)
     text_score_ = font2.render(str(tetris.score), True, (100, 100, 100))
     screen.blit(text_score_, textrect_score_)
-def drawBlock(screen, rect, shape, position):
+def drawBlock(screen, rect, shape, position): #블록 그리기
     for y in range(len(shape)):
         for x in range(len(shape[0])):
             if not shape[y][x] == 0:
