@@ -1,14 +1,14 @@
 오리지널 소스 :  https://github.com/matachi/python-tetris
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s1.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s2.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s3.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s4.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s5.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s6.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s7.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s8.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s9.png)
-![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Project2/s10.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s1.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s2.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s3.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s4.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s5.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s6.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s7.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s8.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s9.png)
+![](https://github.com/gusalsdmlwlq/SE-2017/blob/master/Tetris/s10.png)
 # 게임 설명
 * 기본적인 테트리스
 * 7종류의 블럭
